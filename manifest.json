@@ -1,0 +1,10 @@
+
+{
+  "short_name": "Calculator",
+  "name": "Smart Calculator App",
+  "start_url": "calc.html",
+  "background_color": "#151d30",
+  "theme_color": "#151d30",
+  "display": "standalone",
+  "orientation": "portrait"
+}
